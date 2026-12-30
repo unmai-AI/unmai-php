@@ -1,0 +1,9 @@
+.env
+.env.*
+node_modules/
+vendor/
+unmai-rest.json
+*.sqlite*
+*.pem
+*.key
+.DS_Store

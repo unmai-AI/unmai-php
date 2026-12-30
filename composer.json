@@ -1,0 +1,6 @@
+{
+  "name": "unmai/auth",
+  "description": "Server-side unmAI Auth for PHP and Laravel",
+  "require": {"php": ">=8.2", "ext-curl": "*"},
+  "autoload": {"psr-4": {"Unmai\\Auth\\": "./"}}
+}
