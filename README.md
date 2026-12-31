@@ -92,7 +92,7 @@ Keep your account screens on your own site. The browser talks to your server at 
 1. Register an application under unmAI Auth → Applications. Register an exact HTTPS callback on your site, even though only hosted login uses it. Select a widget if you need chat. Store your client ID and secret on the server. Fund SMS verification. Indian mobile numbers only.
 2. Install a server adapter. Use persistent server-side sessions and Secure, HttpOnly, SameSite=Lax cookies. Configure trusted proxies precisely. Restrict requests to your own HTTPS origin. Apply rate limits and your site's bot checks before the adapter. The hosted CAPTCHA does not run in this embedded flow. Each accepted SMS is billable.
 3. Copy only [the browser SDK](https://github.com/unmai-AI/unmai-browser) to your site's /assets/unmai.mjs. Serve as JavaScript. On Laravel pages include a meta tag named csrf-token with the current CSRF token. Keep the default CSRF middleware.
-4. Use one component per operation in your own pages. The components use ordinary HTML elements and inherit your CSS. Keep auth screens free of session recording, third-party scripts and body logging. The business server handles codes in this integration.
+4. Use one component per operation in your own pages. The browser components use Shadow DOM. Customize them with CSS variables, slots and parts, or [use the headless API](https://github.com/unmai-AI/unmai-browser#headless-api). Keep auth screens free of session recording, third-party scripts and body logging. The business server handles codes in this integration.
 
 ~~~html
 <script type="module" src="/assets/unmai.mjs"></script>
